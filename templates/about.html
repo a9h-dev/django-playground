@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -5,10 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>HTML 5 Boilerplate</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{% static 'css/tailwind.css' %}">
   </head>
-  <body>
-    <h1>Hello Django!</h1>
-    <script src="index.js"></script>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <h1 class="p-8 text-3xl font-semibold tracking-tight">Hello Django!</h1>
   </body>
 </html>
